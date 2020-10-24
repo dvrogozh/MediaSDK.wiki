@@ -1,0 +1,15 @@
+.. content:
+
+Overview
+========
+
+This article provides command line examples which verify that installed version of Media SDK is
+actually functional. For the purpose of this article we will assume that Media SDK and its
+dependencies (such as media driver, libva) are already installed on your system system.
+
+Checking Prerequisites
+======================
+
+Before going to Media SDK examples it is reasonable to review how its prerequisites can be checked.
+First of all, make sure that you see
+
